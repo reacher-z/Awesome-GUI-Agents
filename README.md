@@ -50,6 +50,7 @@ GUI compute agents are AI systems designed to interact with graphical user inter
   - [Cloud Agents](#cloud-agents)
   - [Multi-Device Agents](#multi-device-agents)
 - [By Task Complexity](#by-task-complexity)
+- [Benchmarks & Evaluation](#benchmarks--evaluation)
 - [Resources](#resources)
 
 ## Commercial Agents
@@ -207,6 +208,12 @@ Agents that can operate across multiple device types:
 ## By Task Complexity
 
 *For a full breakdown of agents by task complexity, including Single Workflow, Multiple Workflow, and Complex Workflow Agents, please visit our website: [supernalintelligence.com](https://www.supernalintelligence.com/)*
+
+## Benchmarks & Evaluation
+
+Benchmarks for measuring GUI and browser-agent performance:
+
+- [ClawBench](https://github.com/reacher-z/ClawBench) ([paper](https://arxiv.org/abs/2604.08523), [project](https://claw-bench.com/)) — evaluates browser agents on 283 everyday online tasks across 163 live websites, with isolated environments, five-layer interaction evidence, and agentic judging.
 
 ## Resources
 
